@@ -3,9 +3,9 @@
 cask "replynav" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.0"
-  sha256 arm:   "47230b187be6620adbcc118ca63aa53f0bfa664163d1f4b549636eb277a48c1d",
-         intel: "117d78a5093c548e5eb2f8cc51c7a1f556a0f34badf3aeeb585c0625dd487dab"
+  version "1.4.0"
+  sha256 arm:   "67417d9d2b959e4a28c6e737a0286080dbf03e70498128baf6e8a0f7c38c23a4",
+         intel: "4a0fcf4053c4144b42cb859e4fb1a486f9fa858c55548c2a8bd0a2944c8b9868"
 
   url "https://replynav.s3.eu-west-1.amazonaws.com/releases/stable/#{version}/ReplyNav-osx-#{arch}.dmg"
   name "ReplyNav"
